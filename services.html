@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Services - Colorful Creative Site</title>
+    <meta name="description" content="Explore our colorful creative services including web design, branding, and more.">
+    <meta name="keywords" content="services, web design, branding, creative">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#ff6b6b',
+                        secondary: '#4ecdc4',
+                        accent: '#ffe66d',
+                        dark: '#2d3436',
+                        light: '#f8f9fa'
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            background: linear-gradient(135deg, #4ecdc4, #ff6b6b, #ffe66d);
+            background-size: 400% 400%;
+            animation: gradientShift 10s ease infinite;
+        }
+        @keyframes gradientShift {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col">
+    <!-- Navigation -->
+    <nav class="bg-dark bg-opacity-80 text-light p-4 fixed w-full z-10">
+        <div class="container mx-auto flex justify-between items-center">
+            <a href="index.html" class="text-2xl font-bold text-accent">ColorfulSite</a>
+            <div class="hidden md:flex space-x-6">
+                <a href="index.html" class="hover:text-primary">Home</a>
+                <a href="about.html" class="hover:text-primary">About</a>
+                <a href="services.html" class="hover:text-primary">Services</a>
+                <a href="portfolio.html" class="hover:text-primary">Portfolio</a>
+                <a href="contact.html" class="hover:text-primary">Contact</a>
+            </div>
+            <button class="md:hidden" onclick="toggleMenu()">☰</button>
+        </div>
+        <div id="mobile-menu" class="md:hidden hidden bg-dark bg-opacity-90 mt-4 p-4">
+            <a href="index.html" class="block py-2 hover:text-primary">Home</a>
+            <a href="about.html" class="block py-2 hover:text-primary">About</a>
+            <a href="services.html" class="block py-2 hover:text-primary">Services</a>
+            <a href="portfolio.html" class="block py-2 hover:text-primary">Portfolio</a>
+            <a href="contact.html" class="block py-2 hover:text-primary">Contact</a>
+        </div>
+    </nav>
+
+    <!-- Services Section -->
+    <section class="flex-grow pt-20 px-4 py-8">
+        <div class="container mx-auto max-w-6xl">
+            <h1 class="text-4xl md:text-6xl font-bold text-dark mb-8 text-center">Our Services</h1>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="bg-light bg-opacity-90 rounded-lg p-6 shadow-lg text-center">
+                    <div class="w-20 h-20 bg-primary rounded-full mx-auto mb-4 flex items-center justify-center">
+                        <span class="text-3xl">🎨</span>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4">Web Design</h3>
+                    <p class="text-gray-700">Creating vibrant, responsive websites that capture your brand's essence and engage your audience.</p>
+                </div>
+                <div class="bg-light bg-opacity-90 rounded-lg p-6 shadow-lg text-center">
+                    <div class="w-20 h-20 bg-secondary rounded-full mx-auto mb-4 flex items-center justify-center">
+                        <span class="text-3xl">🚀</span>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4">Branding</h3>
+                    <p class="text-gray-700">Developing unique brand identities with bold colors and creative concepts that stand out.</p>
+                </div>
+                <div class="bg-light bg-opacity-90 rounded-lg p-6 shadow-lg text-center">
+                    <div class="w-20 h-20 bg-accent rounded-full mx-auto mb-4 flex items-center justify-center">
+                        <span class="text-3xl">📱</span>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4">Mobile Optimization</h3>
+                    <p class="text-gray-700">Ensuring your site looks and performs perfectly on all devices, from phones to tablets.</p>
+                </div>
+                <div class="bg-light bg-opacity-90 rounded-lg p-6 shadow-lg text-center">
+                    <div class="w-20 h-20 bg-primary rounded-full mx-auto mb-4 flex items-center justify-center">
+                        <span class="text-3xl">⚡</span>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4">Performance Optimization</h3>
+                    <p class="text-gray-700">Speeding up your site for lightning-fast loading times and better user experience.</p>
+                </div>
+                <div class="bg-light bg-opacity-90 rounded-lg p-6 shadow-lg text-center">
+                    <div class="w-20 h-20 bg-secondary rounded-full mx-auto mb-4 flex items-center justify-center">
+                        <span class="text-3xl">🔍</span>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4">SEO Services</h3>
+                    <p class="text-gray-700">Optimizing your site for search engines to increase visibility and drive more traffic.</p>
+                </div>
+                <div class="bg-light bg-opacity-90 rounded-lg p-6 shadow-lg text-center">
+                    <div class="w-20 h-20 bg-accent rounded-full mx-auto mb-4 flex items-center justify-center">
+                        <span class="text-3xl">💡</span>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4">Creative Consulting</h3>
+                    <p class="text-gray-700">Providing expert advice on design trends, color psychology, and creative strategies.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark bg-opacity-80 text-light p-4 text-center">
+        <p>&copy; 2023 Colorful Creative Site. All rights reserved.</p>
+    </footer>
+
+    <script>
+        function toggleMenu() {
+            const menu = document.getElementById('mobile-menu');
+            menu.classList.toggle('hidden');
+        }
+    </script>
+</body>
+</html>

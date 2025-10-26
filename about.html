@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About - Colorful Creative Site</title>
+    <meta name="description" content="Learn about our colorful creative approach and team.">
+    <meta name="keywords" content="about, creative, team, design">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#ff6b6b',
+                        secondary: '#4ecdc4',
+                        accent: '#ffe66d',
+                        dark: '#2d3436',
+                        light: '#f8f9fa'
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            background: linear-gradient(135deg, #4ecdc4, #ffe66d, #ff6b6b);
+            background-size: 400% 400%;
+            animation: gradientShift 10s ease infinite;
+        }
+        @keyframes gradientShift {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col">
+    <!-- Navigation -->
+    <nav class="bg-dark bg-opacity-80 text-light p-4 fixed w-full z-10">
+        <div class="container mx-auto flex justify-between items-center">
+            <a href="index.html" class="text-2xl font-bold text-accent">ColorfulSite</a>
+            <div class="hidden md:flex space-x-6">
+                <a href="index.html" class="hover:text-primary">Home</a>
+                <a href="about.html" class="hover:text-primary">About</a>
+                <a href="services.html" class="hover:text-primary">Services</a>
+                <a href="portfolio.html" class="hover:text-primary">Portfolio</a>
+                <a href="contact.html" class="hover:text-primary">Contact</a>
+            </div>
+            <button class="md:hidden" onclick="toggleMenu()">☰</button>
+        </div>
+        <div id="mobile-menu" class="md:hidden hidden bg-dark bg-opacity-90 mt-4 p-4">
+            <a href="index.html" class="block py-2 hover:text-primary">Home</a>
+            <a href="about.html" class="block py-2 hover:text-primary">About</a>
+            <a href="services.html" class="block py-2 hover:text-primary">Services</a>
+            <a href="portfolio.html" class="block py-2 hover:text-primary">Portfolio</a>
+            <a href="contact.html" class="block py-2 hover:text-primary">Contact</a>
+        </div>
+    </nav>
+
+    <!-- About Section -->
+    <section class="flex-grow pt-20 px-4 py-8">
+        <div class="container mx-auto max-w-4xl">
+            <h1 class="text-4xl md:text-6xl font-bold text-dark mb-8 text-center">About Us</h1>
+            <div class="bg-light bg-opacity-90 rounded-lg p-8 shadow-lg">
+                <p class="text-lg mb-6">We are a team of passionate creatives who believe in the power of color to inspire and engage. Our approach combines bold, vibrant designs with modern web technologies to create unforgettable digital experiences.</p>
+                <p class="text-lg mb-6">Founded in 2023, we've been pushing the boundaries of what's possible with color in web design. From neon gradients to subtle color harmonies, we craft websites that not only look stunning but also perform flawlessly across all devices.</p>
+                <div class="grid md:grid-cols-2 gap-8 mt-8">
+                    <div class="text-center">
+                        <div class="w-32 h-32 bg-primary rounded-full mx-auto mb-4 flex items-center justify-center">
+                            <span class="text-4xl">🎨</span>
+                        </div>
+                        <h3 class="text-xl font-bold mb-2">Creative Design</h3>
+                        <p>Turning ideas into visually stunning realities</p>
+                    </div>
+                    <div class="text-center">
+                        <div class="w-32 h-32 bg-secondary rounded-full mx-auto mb-4 flex items-center justify-center">
+                            <span class="text-4xl">🚀</span>
+                        </div>
+                        <h3 class="text-xl font-bold mb-2">Modern Tech</h3>
+                        <p>Using cutting-edge tools for optimal performance</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark bg-opacity-80 text-light p-4 text-center">
+        <p>&copy; 2023 Colorful Creative Site. All rights reserved.</p>
+    </footer>
+
+    <script>
+        function toggleMenu() {
+            const menu = document.getElementById('mobile-menu');
+            menu.classList.toggle('hidden');
+        }
+    </script>
+</body>
+</html>
